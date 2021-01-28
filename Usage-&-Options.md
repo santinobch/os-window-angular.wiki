@@ -13,16 +13,17 @@ This is the normal format of a os-window component instance:
     [maximizable]="true"
     [resizable]="true"
     position="right bottom">
-        <window-title>
-            <span> <!-- Fill me with a title --> </span>
-  
-            <!-- You can put stuff here too! -->
-        </window-title>
 
-        <window-content>
-           <!-- Fill me with content -->
-        </window-content>
-    </os-window>
+    <window-title>
+        <span> <!-- Fill me with a title --> </span>
+  
+        <!-- You can put stuff here too! -->
+    </window-title>
+
+    <window-content>
+        <!-- Fill me with content -->
+    </window-content>
+</os-window>
 ```
 
 ## os-window
