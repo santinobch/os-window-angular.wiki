@@ -28,7 +28,7 @@ This is the normal format of a os-window component instance:
 
 ## os-window
 
-The `<os-window>` tag initialize the window and a lot of options:
+The `<os-window>` tag initializes the window which has this options:
 
 ### Theme & Variant
 
