@@ -3,7 +3,7 @@
 Run this to add the library to your project:
 
 ```
- ng add @santinobch/os-window-angular
+ ng add @santinobch/os-window-angular ngx-scrollbar @angular/flex-layout @angular/cdk
 ```
 
 Then add the component to your `app.module.ts`
