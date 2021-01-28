@@ -1,4 +1,4 @@
-Sometimes you just want to declare a lot of windows and don't care about the Theme & Variant option. You can use **os-config** for that:
+Sometimes you just want to declare a lot of windows and don't write the Theme & Variant option for each one. You can use **os-config** for that:
 
 ```
 <os-config theme="win98" variant="classic">
@@ -31,7 +31,7 @@ Sometimes you just want to declare a lot of windows and don't care about the The
 
 This will set both windows with the Win98 Classic theme. 
 
-In the case you want to have a specific theme for just **one** of the windows you can set it as you would do it normally, this will override the global theme for that window:
+In the case you want to have a specific theme for one of the windows, you can set it as you would do it normally, this will override the global theme for that window:
 
 ```
 <os-config theme="win98" variant="classic">
