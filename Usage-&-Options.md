@@ -37,7 +37,7 @@ These choose the Theme and the theme Variant. At the moment the available Themes
 - arc (Variants: light, lighter, dark, darker)
 - win98 (Variants: classic, vaporwave)
 
-Check [Global Themes](https://github.com/santinobch/Portafolio/wiki/Global-Themes) on how to set one theme to multiple windows.
+Check [Global Themes](https://github.com/santinobch/os-window-angular/wiki/Global-Themes) on how to set one theme to multiple windows.
 
 ### minHeight & minWidth
 
