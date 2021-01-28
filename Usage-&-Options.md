@@ -45,7 +45,7 @@ The window will not resize under the inputed value. In the example the window ca
 
 ### Height & Width
 
-Sets the Height & Width of the window.
+Sets the initial Height & Width of the window.
 
 ### Maximizable
 
