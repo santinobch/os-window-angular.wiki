@@ -68,4 +68,4 @@ Anything you put inside the span tag will be treated as the title. You can put t
 
 ## window-content
 
-Content goes here!
+Content goes here! Fill it with anything your heart desires!
