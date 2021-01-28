@@ -9,12 +9,13 @@ Run this to add the library to your project:
 Then add the component to your `app.module.ts`
 
 ```
-  import { OsWindowModule } from './os-window/os-window.module';
+  import { OsWindowModule, OsConfigModule } from './os-window/os-window.module';
 
   ...
 
   imports: [
-    OsWindowModule
+    OsWindowModule,
+    OsConfigModule
   ]
 
 ```
