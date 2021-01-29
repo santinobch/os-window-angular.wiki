@@ -4,4 +4,4 @@ I have made a custom npm script that compiles the library automatically, **This 
 
 After deleting `./dist` it builds `os-window-angular`, runs `ngcc`, and uses `npm link` to link the product build with `testing-app`. 
 
-Run `ng serve` to initialize `testing-app`.
+**Run `ng serve` to initialize `testing-app`.**
