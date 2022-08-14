@@ -39,7 +39,7 @@ Check [Theming](https://github.com/santinobch/os-window-angular/wiki/Theming) on
 
 ### minHeight & minWidth
 
-The window will not resize under the inputed value. In the example the window cann't  get smaller than 300px * 300px.
+The window will not resize under the inputed value. In the example the window can't  get smaller than 300px * 300px.
 
 ### Height & Width
 
