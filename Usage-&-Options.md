@@ -35,7 +35,7 @@ These choose the Theme and the theme Variant. At the moment the available Themes
 - arc (Variants: light & dark)
 - win98 (Variants: classic & vaporwave)
 
-Check [Theming](https://github.com/santinobch/os-window-angular/wiki/Themings) on how to set one theme to multiple windows.
+Check [Theming](https://github.com/santinobch/os-window-angular/wiki/Theming) on how to set one theme to multiple windows.
 
 ### minHeight & minWidth
 
