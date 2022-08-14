@@ -74,3 +74,21 @@ In the case you want to have a specific theme for one of the windows, you can se
 
 </os-config>
 ```
+
+Using `os-config` will set all windows to the choosen theme (except the ones configured like above) that means that the folling code works: 
+
+```html
+
+<os-config theme="win98" variant="classic"></os-config>
+
+<!-- Uses global theme, even if it's outside of the os-config tag -->
+<os-window>
+
+   <window-title>
+      Window 3
+   </window-title>
+   <window-content>
+      ...
+   </window-content>
+</os-window>
+```
