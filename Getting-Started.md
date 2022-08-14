@@ -24,4 +24,6 @@ Then add the component to your `app.module.ts`
 
 ```
 
+## Usage
+
 **Check [Usage](https://github.com/santinobch/os-window-angular/wiki/Usage-&-Options) on how the window options work.**
