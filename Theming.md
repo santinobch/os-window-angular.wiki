@@ -28,16 +28,7 @@ In the case you want to have a specific theme for one of the windows, you can se
 <os-config theme="win98" variant="classic"></os-config>
 
 <!-- Sets window to Arc Dark theme -->
-<os-window theme="arc" variant="dark">
-
-    <window-title>
-        Window 1
-    </window-title>
-    <window-content>
-        ...
-    </window-content>
-
-</os-window>
+<os-window theme="arc" variant="dark"> ... </os-window>
 
 <!-- Both use global theme -->
 <os-window> ... </os-window>
