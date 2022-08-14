@@ -1,5 +1,7 @@
 ## Installation
 
+***HEADS UP 0.2 BROKE COMPATIBILITY WITH FIREFOX AND I DON'T KNOW WHY***
+
 
 Run this to add the library to your project:
 
