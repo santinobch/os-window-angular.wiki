@@ -15,9 +15,9 @@ imports: [
 
 ## Structure
 
-This is the normal format of a button component instance:
+To create a os-button you need to add the `os-button` attribute to the `button` tag. This is the normal format of a button component instance:
 
-``` 
+```html
 <button 
   os-button 
   theme="arc" 
@@ -25,9 +25,18 @@ This is the normal format of a button component instance:
   </button>
 ```
 
-## os-window
+You also can use the `os-icon-button` attribute which has different styles that better acomodate an image inside the button. I may remove this on release `0.3`
 
-The `<os-window>` tag initializes the window which has this options:
+```html
+<button 
+  os-button 
+  theme="arc" 
+  variant="dark" 
+  src='./path/to/file'
+  </button>
+```
+
+## Options
 
 ### Theme & Variant
 
@@ -36,35 +45,4 @@ These choose the Theme and the theme Variant. At the moment the available Themes
 - arc (Variants: light & dark)
 - win98 (Variants: classic & vaporwave)
 
-Check [Theming](https://github.com/santinobch/os-window-angular/wiki/Theming) on how to set one theme to multiple windows.
-
-### minHeight & minWidth
-
-The window will not resize under the inputed value. In the example the window can't  get smaller than 300px * 300px.
-
-### Height & Width
-
-Sets the initial Height & Width of the window.
-
-### Maximizable
-
-Will stop the window from maximizing if set to false, and also will hide the maximize button.
-
-### Resizable
-
-Disables resizing for the user, if set to false.
-
-### Position
-
-Initial position of the window, first string determines X coordinates and the second one Y coordinates. It does not accept numbers at the moment.
-
-- X Coordinates: `left center right`
-- Y Coordinated: `top center bottom`
-
-## window-title
-
-Anything you put here will be put in the title.
-
-## window-content
-
-Content goes here! Fill it with anything your heart desires!
+You can use `os-config` to set one theme to multiple components. Check [Theming](https://github.com/santinobch/os-window-angular/wiki/Theming) on how to do it.
