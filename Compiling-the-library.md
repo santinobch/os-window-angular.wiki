@@ -2,7 +2,7 @@ I have made a custom npm script that compiles the library automatically, **This 
 
 ```npm run compile```
 
-After deleting `./dist` it builds `os-window-angular`, and uses `npm link` to link the build with `testing-app`. You can then check the build work by editing the `app.module.ts` file on the `testing-app`, you must comment:
+After deleting `./dist` it builds `os-window-angular`, and uses `npm link` to link the build with `testing-app`. You can then check if the build is working by editing the `app.module.ts` file on the `testing-app`, you must comment:
 
 ```import { OsWindowModule, OsConfigModule, OsButtonModule } from '../../../os-window-angular/src/public-api';```
 
