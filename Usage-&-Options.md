@@ -15,9 +15,7 @@ This is the normal format of a os-window component instance:
     position="right bottom">
 
     <window-title>
-        <span> <!-- Fill me with a title --> </span>
-  
-        <!-- You can put stuff here too! -->
+        <!-- Fill me with a title -->
     </window-title>
 
     <window-content>
