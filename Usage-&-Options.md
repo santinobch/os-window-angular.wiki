@@ -32,8 +32,8 @@ The `<os-window>` tag initializes the window which has this options:
 
 These choose the Theme and the theme Variant. At the moment the available Themes & Variants are:
 
-- arc (Variants: light, lighter, dark, darker)
-- win98 (Variants: classic, vaporwave)
+- arc (Variants: light & dark)
+- win98 (Variants: classic & vaporwave)
 
 Check [Global Themes](https://github.com/santinobch/os-window-angular/wiki/Global-Themes) on how to set one theme to multiple windows.
 
@@ -62,7 +62,7 @@ Initial position of the window, first string determines X coordinates and the se
 
 ## window-title
 
-Anything you put inside the span tag will be treated as the title. You can put things outside the span tag if you want, it's just the easist way i found to hack themes into the title.
+Anything you put here will be put in the title.
 
 ## window-content
 
