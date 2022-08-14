@@ -3,17 +3,8 @@ Sometimes you just want to declare a lot of windows and don't write the Theme & 
 ```html
 <os-config theme="win98" variant="classic">
 
-    <os-window>
-
-        <window-title>
-            Window 1
-        </window-title>
-        <window-content>
-            ...
-        </window-content>
-
-    </os-window>
-
+   <os-window> ... </os-window>
+   <os-window> ... </os-window>
 </os-config>
 ```
 
@@ -26,12 +17,8 @@ The folling code also works:
 <!-- Uses global theme, even if it's outside of the os-config tag -->
 <os-window>
 
-   <window-title>
-      Window 3
-   </window-title>
-   <window-content>
-      ...
-   </window-content>
+   <os-window> ... </os-window>
+   <os-window> ... </os-window>
 </os-window>
 ```
 
