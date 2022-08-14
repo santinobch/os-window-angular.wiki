@@ -1,4 +1,4 @@
-# Global styles
+## Global styles
 
 Sometimes you just want to declare a lot of windows and don't write the Theme & Variant option for each one. You can use **os-config** for that:
 
@@ -22,7 +22,7 @@ This will set all windows to the Win98 Classic theme.  The folling code also wor
 
 ```
 
-# Single window style
+## Single window style
 
 In the case you want to have a specific theme for one of the windows, you can set it as you would do it normally, this will override the global theme for that window:
 
