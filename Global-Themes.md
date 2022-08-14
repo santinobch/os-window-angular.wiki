@@ -1,12 +1,12 @@
 Sometimes you just want to declare a lot of windows and don't write the Theme & Variant option for each one. You can use **os-config** for that:
 
-```
+```html
 <os-config theme="win98" variant="classic">
 
     <os-window>
 
         <window-title>
-            <span>Window 1</span>
+            Window 1
         </window-title>
         <window-content>
             ...
@@ -18,7 +18,7 @@ Sometimes you just want to declare a lot of windows and don't write the Theme & 
     <os-window>
 
         <window-title>
-            <span>Window 2</span>
+            Window 2
         </window-title>
         <window-content>
             ...
@@ -33,14 +33,14 @@ This will set both windows with the Win98 Classic theme.
 
 In the case you want to have a specific theme for one of the windows, you can set it as you would do it normally, this will override the global theme for that window:
 
-```
+```html
 <os-config theme="win98" variant="classic">
     
     <!-- Sets window to Arc Dark theme -->
     <os-window theme="arc" variant="dark">
 
         <window-title>
-            <span>Window 1</span>
+            Window 1
         </window-title>
         <window-content>
             ...
@@ -52,7 +52,7 @@ In the case you want to have a specific theme for one of the windows, you can se
     <os-window>
 
         <window-title>
-            <span>Window 2</span>
+            Window 2
         </window-title>
         <window-content>
             ...
@@ -64,7 +64,7 @@ In the case you want to have a specific theme for one of the windows, you can se
     <os-window>
 
         <window-title>
-            <span>Window 3</span>
+            Window 3
         </window-title>
         <window-content>
             ...
