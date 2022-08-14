@@ -15,11 +15,9 @@ This will set all windows to the Win98 Classic theme.  The folling code also wor
 <os-config theme="win98" variant="classic"></os-config>
 
 <!-- Uses global theme, even if it's outside of the os-config tag -->
-<os-window>
+<os-window> ... </os-window>
+<os-window> ... </os-window>
 
-   <os-window> ... </os-window>
-   <os-window> ... </os-window>
-</os-window>
 ```
 
 In the case you want to have a specific theme for one of the windows, you can set it as you would do it normally, this will override the global theme for that window:
