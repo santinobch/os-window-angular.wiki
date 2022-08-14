@@ -39,27 +39,7 @@ In the case you want to have a specific theme for one of the windows, you can se
 
 </os-window>
 
-<!-- Uses global theme -->
-<os-window>
-
-    <window-title>
-        Window 2
-    </window-title>
-    <window-content>
-        ...
-    </window-content>
-
-</os-window>
-
-<!-- Uses global theme -->
-<os-window>
-
-    <window-title>
-        Window 3
-    </window-title>
-    <window-content>
-        ...
-    </window-content>
-
-</os-window>
+<!-- Both use global theme -->
+<os-window> ... </os-window>
+<os-window> ... </os-window>
 ```
