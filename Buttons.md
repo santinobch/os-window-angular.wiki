@@ -31,7 +31,7 @@ You also can use the `os-icon-button` attribute which has different styles that 
 
 ```html
 <button 
-  os-button 
+  os-icon-button 
   theme="arc" 
   variant="dark" 
   src='./path/to/file'
