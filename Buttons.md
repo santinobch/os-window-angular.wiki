@@ -1,7 +1,5 @@
 ## Usage
 
-***BUTTONS ARE BROKEN ON FIREFOX WILL FIX SOON***
-
 [I love buttons](https://www.youtube.com/watch?v=K4dx42YzQCE) to use them you need to import them and then add them to the NgModule imports:
 
 ```typescript
@@ -27,14 +25,13 @@ To create a os-button you need to add the `os-button` attribute to the `button` 
   </button>
 ```
 
-You also can use the `os-icon-button` attribute which has different styles that better acomodate an image inside the button. I may remove this on release `0.3`
+You also can use the `os-icon-button` attribute which has different styles that better acomodate an `<img>` inside the button.
 
 ```html
 <button 
   os-icon-button 
   theme="arc" 
   variant="dark" 
-  src='./path/to/file'
   </button>
 ```
 
