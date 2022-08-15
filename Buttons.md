@@ -1,6 +1,6 @@
 ## Usage
 
-***BUTTONS ARE BROKEN ON FIREFOX***
+***BUTTONS ARE BROKEN ON FIREFOX WILL FIX SOON***
 
 [I love buttons](https://www.youtube.com/watch?v=K4dx42YzQCE) to use them you need to import them and then add them to the NgModule imports:
 
