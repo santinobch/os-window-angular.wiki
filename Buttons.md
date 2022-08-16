@@ -31,7 +31,7 @@ You also can use the `os-icon-button` attribute which has different styles that 
   os-icon-button 
   theme="arc" 
   variant="dark">
-    <img src=">
+    <img src="...">
   </button>
 ```
 
