@@ -1,6 +1,6 @@
 ## Global styles
 
-Sometimes you just want to declare a lot of windows and don't write the Theme & Variant option for each one. You can use **os-config** for that:
+Sometimes you just want to declare a lot of windows or components and don't write the Theme & Variant option for each one. You can use **os-config** for that:
 
 ```html
 <os-config theme="win98" variant="classic">
@@ -10,7 +10,7 @@ Sometimes you just want to declare a lot of windows and don't write the Theme & 
 </os-config>
 ```
 
-This will set all windows to the Win98 Classic theme.  The folling code also works: 
+This will set all windows & components to the Win98 Classic theme.  The folling code also works: 
 
 ```html
 
