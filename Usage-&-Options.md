@@ -2,7 +2,7 @@
 
 This is the normal format of a os-window component instance:
 
-``` 
+```html
 <os-window 
     theme="arc"
     variant="dark"
