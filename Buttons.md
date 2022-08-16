@@ -20,7 +20,7 @@ To create a os-button you need to add the `os-button` attribute to the `button` 
 <button 
   os-button 
   theme="arc" 
-  variant="dark" 
+  variant="dark">
   </button>
 ```
 
@@ -30,7 +30,8 @@ You also can use the `os-icon-button` attribute which has different styles that 
 <button 
   os-icon-button 
   theme="arc" 
-  variant="dark" 
+  variant="dark">
+    <img src=">
   </button>
 ```
 
