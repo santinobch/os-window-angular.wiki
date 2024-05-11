@@ -7,3 +7,4 @@
     3. [Radio](https://github.com/santinobch/os-window-angular/wiki/3.-Components#Radio)
 4. [Theming](https://github.com/santinobch/os-window-angular/wiki/4.-Theming)
 5. [Theme list](https://github.com/santinobch/os-window-angular/wiki/5.-Theme-list)
+6. [Custom themes](https://github.com/santinobch/os-window-angular/wiki/6.-Custom-Themes)
